@@ -1,0 +1,17 @@
+{
+  "name": "rtl-omnichannel-stock-sync",
+  "displayName": "Đồng bộ tồn kho đa kênh giữa Cửa hàng POS, Website và Sàn TMĐT",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/rtl-omnichannel-stock-sync",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Đồng bộ tồn kho đa kênh giữa Cửa hàng POS, Website và Sàn TMĐT - kiến trúc đồng bộ tồn kho thời gian thực (Real-time Inventory Sync) giữa cửa hàng | AI Skill Bán lẻ & Chuỗi cung ứng",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Áp dụng skill rtl-omnichannel-stock-sync cho nghiệp vụ hiện tại",
+    "Kiểm tra dữ liệu đầu vào và checklist nghiệm thu cho rtl-omnichannel-stock-sync"
+  ]
+}
